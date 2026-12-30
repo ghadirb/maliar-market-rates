@@ -1,12 +1,12 @@
 {
-  "currency": 2933850.0,
-  "gold": 251792080.0,
-  "coinEmami": 2570950000.0,
-  "coinHalf": 1341320000.0,
-  "coinQuarter": 737260000.0,
+  "currency": 2949562.5,
+  "gold": 253512445.0,
+  "coinEmami": 2547530000.0,
+  "coinHalf": 1323700000.0,
+  "coinQuarter": 729440000.0,
   "coinGerami": 366666666.6666667,
-  "coinBahar": 2491140000.0,
-  "updatedAt": "2026-12-30T11:56:13.533057+00:00",
+  "coinBahar": 2483950000.0,
+  "updatedAt": "2026-12-30T19:37:22.611591+00:00",
   "source": "SERVIX",
   "status": "ok"
 }
